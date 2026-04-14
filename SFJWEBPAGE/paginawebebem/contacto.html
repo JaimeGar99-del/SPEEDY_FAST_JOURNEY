@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contáctanos — SFJ Speedy Fast Journey</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style/globalstyless.css">
+  <link rel="stylesheet" href="style/contacto.css">
+</head>
+<body>
+
+  <input type="checkbox" id="toggle-carrito">
+
+
+  <label class="carrito-overlay" for="toggle-carrito"></label>
+
+
+  <div id="sfj-drawer">
+    <div class="drawer-header">
+      <h3>Tu pedido 🛒</h3>
+      <label class="drawer-cerrar" for="toggle-carrito">✕</label>
+    </div>
+
+    <div class="drawer-lista">
+
+      <div class="carrito-item">
+        <span class="item-emoji">🍔</span>
+        <div class="item-info">
+          <p class="item-nombre">Hamburguesa Clásica</p>
+          <p class="item-precio">$18.000</p>
+        </div>
+        <span class="item-cantidad">x1</span>
+      </div>
+      <div class="carrito-item">
+        <span class="item-emoji">🥤</span>
+        <div class="item-info">
+          <p class="item-nombre">Coca-Cola</p>
+          <p class="item-precio">$5.000</p>
+        </div>
+        <span class="item-cantidad">x2</span>
+      </div>
+      <div class="carrito-item">
+        <span class="item-emoji">🍕</span>
+        <div class="item-info">
+          <p class="item-nombre">Pizza Margarita</p>
+          <p class="item-precio">$24.000</p>
+        </div>
+        <span class="item-cantidad">x1</span>
+      </div>
+    </div>
+
+    <div class="drawer-pie">
+      <div class="pie-fila">
+        <span>Subtotal</span>
+        <strong>$52.000</strong>
+      </div>
+      <div class="pie-fila envio">
+        <span>Envío</span>
+        <span>$3.500</span>
+      </div>
+      <div class="pie-fila total">
+        <span>Total</span>
+        <strong>$55.500</strong>
+      </div>
+      <a href="#" class="btn-pedir">Ir a pagar →</a>
+      <a href="#" class="btn-vaciar">Vaciar carrito</a>
+    </div>
+  </div>
+
+  <nav>
+    <div class="logo">
+      <img src="img/Logo_Naranja-removebg-preview.webp" alt="Logo SFJ">
+      <span>Speedy Fast Journey</span>
+    </div>
+    <ul class="menu">
+      <li><a href="home.html">Inicio</a></li>
+      <li><a href="restaurante.html">Restaurantes</a></li>
+      <li><a href="catalogo.html">Catálogo</a></li>
+      <li><a href="quienes-somos.html">Quiénes Somos</a></li>
+      <li><a href="contacto.html" class="boton-contacto">Contáctanos</a></li>
+    </ul>
+    <label class="boton-carrito" for="toggle-carrito">🛒</label>
+  </nav>
+
+
+  <section class="con-hero">
+    <div class="con-hero-texto">
+      <span class="etiqueta-amarilla">📬 Estamos aquí para ti</span>
+      <h1>Hablemos, <span>cuéntanos todo</span></h1>
+      <p>¿Tienes una duda, quieres unirte o simplemente saludarnos? Escríbenos y te respondemos en menos de 24 horas.</p>
+    </div>
+  </section>
+
+
+  <section class="con-tarjetas">
+    <a href="tel:+573001234567" class="con-tarjeta">
+      <div class="con-icono naranja">📱</div>
+      <h4>Llámanos</h4>
+      <p>Lun – Sáb, 8am a 8pm</p>
+      <span class="con-link">+57 300 123 4567</span>
+    </a>
+    <a href="/cdn-cgi/l/email-protection#11797e7d705162777b3f727e7c" class="con-tarjeta">
+      <div class="con-icono amarillo">✉️</div>
+      <h4>Escríbenos</h4>
+      <p>Respuesta en menos de 24h</p>
+      <span class="con-link"><span class="__cf_email__" data-cfemail="e1898e8d80a192878bcf828e8c">[email&#160;protected]</span></span>
+    </a>
+    <a href="https://wa.me/573001234567" target="_blank" class="con-tarjeta">
+      <div class="con-icono verde">💬</div>
+      <h4>WhatsApp</h4>
+      <p>Chat directo, disponible 24/7</p>
+      <span class="con-link">Abrir WhatsApp →</span>
+    </a>
+  </section>
+
+
+  <section class="con-principal">
+
+
+    <div class="con-formulario-wrap">
+      <p class="subtitulo">Escríbenos</p>
+      <h2>Envíanos un mensaje</h2>
+      <p class="con-subtexto">Completa el formulario y te contactenoss a la brevedad.</p>
+
+      <form class="con-formulario" action="mailto:hola@sfj.com" method="get" enctype="text/plain">
+        <div class="fila-2">
+          <div class="campo">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+          </div>
+          <div class="campo">
+            <label for="apellido">Apellido</label>
+            <input type="text" id="apellido" name="apellido" placeholder="Tu apellido" required>
+          </div>
+        </div>
+        <div class="campo">
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required>
+        </div>
+        <div class="campo">
+          <label for="telefono">Teléfono (opcional)</label>
+          <input type="tel" id="telefono" name="telefono" placeholder="+57 300 000 0000">
+        </div>
+        <div class="campo">
+          <label for="asunto">Asunto</label>
+          <select id="asunto" name="asunto" required>
+            <option value="">Selecciona un asunto...</option>
+            <option value="soporte">Soporte al cliente</option>
+            <option value="negocio">Quiero registrar mi negocio</option>
+            <option value="repartidor">Quiero ser repartidor</option>
+            <option value="pedido">Problema con mi pedido</option>
+            <option value="sugerencia">Sugerencias</option>
+            <option value="otro">Otro</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+        </div>
+        <button type="submit" class="btn-enviar">Enviar mensaje →</button>
+      </form>
+    </div>
+
+
+    <div class="con-lateral">
+
+
+      <div class="con-faq">
+        <p class="subtitulo">Preguntas frecuentes</p>
+        <h2>¿Tienes dudas?</h2>
+
+        <div class="faq-item">
+          <a href="#faq1" class="faq-pregunta">¿Cuánto tarda la entrega? <span>+</span></a>
+          <div class="faq-respuesta" id="faq1">
+            <p>El tiempo promedio es de 30 minutos, dependiendo de la distancia y demanda del momento.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <a href="#faq2" class="faq-pregunta">¿Cómo registro mi restaurante? <span>+</span></a>
+          <div class="faq-respuesta" id="faq2">
+            <p>Usa el formulario con el asunto "Quiero registrar mi negocio" y te contactamos en menos de 24h.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <a href="#faq3" class="faq-pregunta">¿Cómo me convierto en repartidor? <span>+</span></a>
+          <div class="faq-respuesta" id="faq3">
+            <p>Completa el formulario con el asunto "Quiero ser repartidor" y te enviamos toda la información.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <a href="#faq4" class="faq-pregunta">¿Puedo cancelar un pedido? <span>+</span></a>
+          <div class="faq-respuesta" id="faq4">
+            <p>Sí, puedes cancelar dentro de los primeros 5 minutos contactando nuestro soporte por WhatsApp.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <a href="#faq5" class="faq-pregunta">¿Qué métodos de pago aceptan? <span>+</span></a>
+          <div class="faq-respuesta" id="faq5">
+            <p>Aceptamos tarjetas crédito/débito, PSE, Nequi, Daviplata y efectivo al momento de entrega.</p>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="con-social">
+        <h4>Síguenos en redes</h4>
+        <div class="social-grid">
+          <a href="https://facebook.com" target="_blank" class="social-btn fb">📘 Facebook</a>
+          <a href="https://instagram.com" target="_blank" class="social-btn ig">📸 Instagram</a>
+          <a href="https://twitter.com" target="_blank" class="social-btn tw">🐦 Twitter</a>
+          <a href="https://wa.me/573001234567" target="_blank" class="social-btn wa">💬 WhatsApp</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+
+
+  <footer>
+    <div class="footer-columnas">
+      <div>
+        <p class="footer-logo"><span>SFJ</span> Speedy Fast Journey</p>
+        <p>Conectamos los mejores sabores de la ciudad con las personas que los desean.</p>
+      </div>
+      <div>
+        <h4>Asóciate</h4>
+        <ul>
+          <li><a href="contacto.html">Cómo ser repartidor</a></li>
+          <li><a href="contacto.html">Haz tu tienda</a></li>
+          <li><a href="contacto.html">Programa de afiliados</a></li>
+          <li><a href="contacto.html">Tarifas y planes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Info SFJ</h4>
+        <ul>
+          <li><a href="contacto.html">Acerca de nosotros</a></li>
+          <li><a href="contacto.html">Contáctanos</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Prensa</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Términos de uso</a></li>
+          <li><a href="#">Política de privacidad</a></li>
+          <li><a href="#">Cookies</a></li>
+          <li><a href="#">Ayuda</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-inferior">
+      <p>© 2026 SFJ Speedy Fast Journey. Todos los derechos reservados.</p>
+      <div class="redes">
+        <a href="https://facebook.com" target="_blank">f</a>
+        <a href="https://linkedin.com" target="_blank">in</a>
+        <a href="https://twitter.com" target="_blank">tw</a>
+        <a href="https://instagram.com" target="_blank">ig</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

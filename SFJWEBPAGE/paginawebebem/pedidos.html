@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mis Pedidos — SFJ Speedy Fast Journey</title>
+  <!-- Fuentes de Google -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <!-- Nuestros estilos -->
+  <link rel="stylesheet" href="style/globalstyless.css">
+  <link rel="stylesheet" href="style/bodypedidosstyless.css">
+</head>
+<body>
+
+ 
+  <!-- CHECKBOX que controla el carrito (invisible) -->
+  <input type="checkbox" id="toggle-carrito">
+
+  <!--  OVERLAY: click cierra el carrito -->
+  <label class="carrito-overlay" for="toggle-carrito"></label>
+
+  <!--  DRAWER DEL CARRITO -->
+  <div id="sfj-drawer">
+    <div class="drawer-header">
+      <h3>Tu pedido 🛒</h3>
+      <label class="drawer-cerrar" for="toggle-carrito">✕</label>
+    </div>
+
+    <div class="drawer-lista">
+      <!-- PRODUCTOS DEL CARRITO -->
+      <div class="carrito-item">
+        <span class="item-emoji">🍔</span>
+        <div class="item-info">
+          <p class="item-nombre">Hamburguesa Clásica</p>
+          <p class="item-precio">$18.000</p>
+        </div>
+        <span class="item-cantidad">x1</span>
+      </div>
+      <div class="carrito-item">
+        <span class="item-emoji">🥤</span>
+        <div class="item-info">
+          <p class="item-nombre">Coca-Cola</p>
+          <p class="item-precio">$5.000</p>
+        </div>
+        <span class="item-cantidad">x2</span>
+      </div>
+      <div class="carrito-item">
+        <span class="item-emoji">🍕</span>
+        <div class="item-info">
+          <p class="item-nombre">Pizza Margarita</p>
+          <p class="item-precio">$24.000</p>
+        </div>
+        <span class="item-cantidad">x1</span>
+      </div>
+    </div>
+
+    <div class="drawer-pie">
+      <div class="pie-fila">
+        <span>Subtotal</span>
+        <strong>$52.000</strong>
+      </div>
+      <div class="pie-fila envio">
+        <span>Envío</span>
+        <span>$3.500</span>
+      </div>
+      <div class="pie-fila total">
+        <span>Total</span>
+        <strong>$55.500</strong>
+      </div>
+      <a href="#" class="btn-pedir">Ir a pagar →</a>
+      <a href="#" class="btn-vaciar">Vaciar carrito</a>
+    </div>
+  </div>
+
+  <!-- BARRA DE NAVEGACIÓN -->
+  <nav>
+    <div class="logo">
+      <img src="img/Logo_Naranja-removebg-preview.webp" alt="Logo SFJ">
+      <span>Speedy Fast Journey</span>
+    </div>
+    <ul class="menu">
+      <li><a href="home.html">Inicio</a></li>
+      <li><a href="restaurante.html">Restaurantes</a></li>
+      <li><a href="catalogo.html">Catálogo</a></li>
+      <li><a href="contacto.html" class="boton-contacto">Contáctanos</a></li>
+    </ul>
+    <!-- BOTÓN CARRITO: label que activa el checkbox -->
+    <label class="boton-carrito" for="toggle-carrito">🛒</label>
+  </nav>
+
+  <!-- HERO: ESTADO DEL PEDIDO EN CURSO -->
+  <section class="hero tracking">
+    <!-- Imagen de fondo -->
+    <img class="hero-fondo" src="img/repartidor.jpeg" alt="Entrega en camino">
+    <!-- Capa oscura -->
+    <div class="hero-oscuro"></div>
+    <!-- Contenido -->
+    <div class="hero-texto">
+      <span class="etiqueta-amarilla">🚴 Pedido en camino</span>
+      <h1>Tu pedido está <span>llegando</span></h1>
+      <p>Sigue el recorrido en tiempo real y prepárate para recibir tu comida.</p>
+
+      <div class="estado-pedido">
+        <div class="paso activo">✔ Pedido recibido</div>
+        <div class="paso activo">✔ En preparación</div>
+        <div class="paso actual">🚴 En camino</div>
+        <div class="paso">⏳ Entregado</div>
+      </div>
+
+      <div class="tiempo-entrega">
+        ⏱ Llegada estimada: <strong>10 – 15 min</strong>
+      </div>
+
+      <div class="hero-botones">
+        <a href="#mapa" class="boton-naranja">Ver mapa en tiempo real</a>
+        <a href="#" class="boton-transparente">Contactar repartidor</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESUMEN DEL PEDIDO -->
+  <section class="resumen-pedido">
+    <h2>Tu pedido</h2>
+    <div class="pedido-card">
+      <p>🍔 Hamburguesa x2</p>
+      <p>🥤 Coca-Cola x1</p>
+      <hr>
+      <p><strong>Total:</strong> $34.000</p>
+      <p><strong>Dirección:</strong> Cra 10 #20-30</p>
+    </div>
+  </section>
+
+  <!-- MAPA DEL REPARTIDOR -->
+  <section class="mapa" id="mapa">
+    <p class="subtitulo">En tiempo real</p>
+    <h2>Ubicación del repartidor</h2>
+    <div class="mapa-contenedor">
+    <div class="mapa-contenedor">
+  
+      <!-- MAPA -->
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d244.79161902509105!2d-74.78062246507076!3d10.98857069161809!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8ef42d0025832995%3A0x6ee5ef55547f7da6!2sRiwi!5e0!3m2!1ses-419!2sco!4v1776111990625!5m2!1ses-419!2sco" width="800" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <!-- REPARTIDOR -->
+      <div class="repartidor" id="repartidor">🚴</div>
+
+      <!-- INFO FLOTANTE -->
+      <div class="info-repartidor" id="infoRepartidor">
+        🚴 En camino • 15 min
+      </div>
+
+    </div>
+   
+  </section>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    <div class="footer-columnas">
+      <div>
+        <p class="footer-logo"><span>SFJ</span> Speedy Fast Journey</p>
+        <p>Conectamos los mejores sabores de la ciudad con las personas que los desean.</p>
+      </div>
+      <div>
+        <h4>Asóciate</h4>
+        <ul>
+          <li><a href="contacto.html">Cómo ser repartidor</a></li>
+          <li><a href="contacto.html">Haz tu tienda</a></li>
+          <li><a href="contacto.html">Programa de afiliados</a></li>
+          <li><a href="contacto.html">Tarifas y planes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Info SFJ</h4>
+        <ul>
+          <li><a href="contacto.html">Acerca de nosotros</a></li>
+          <li><a href="contacto.html">Contáctanos</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Prensa</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Términos de uso</a></li>
+          <li><a href="#">Política de privacidad</a></li>
+          <li><a href="#">Cookies</a></li>
+          <li><a href="#">Ayuda</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-inferior">
+      <p>© 2026 SFJ Speedy Fast Journey. Todos los derechos reservados.</p>
+      <div class="redes">
+        <a href="https://facebook.com" target="_blank">f</a>
+        <a href="https://linkedin.com" target="_blank">in</a>
+        <a href="https://twitter.com" target="_blank">tw</a>
+        <a href="https://instagram.com" target="_blank">ig</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

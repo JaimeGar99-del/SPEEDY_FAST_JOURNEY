@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurantes — SFJ Speedy Fast Journey</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style/globalstyless.css">
+  <link rel="stylesheet" href="style/restaurante.css">
+</head>
+<body>
+
+  <input type="checkbox" id="toggle-carrito">
+
+
+  <label class="carrito-overlay" for="toggle-carrito"></label>
+
+
+  <div id="sfj-drawer">
+    <div class="drawer-header">
+      <h3>Tu pedido 🛒</h3>
+      <label class="drawer-cerrar" for="toggle-carrito">✕</label>
+    </div>
+
+    <div class="drawer-lista">
+
+      <div class="carrito-item">
+        <span class="item-emoji">🍔</span>
+        <div class="item-info">
+          <p class="item-nombre">Hamburguesa Clásica</p>
+          <p class="item-precio">$18.000</p>
+        </div>
+        <span class="item-cantidad">x1</span>
+      </div>
+      <div class="carrito-item">
+        <span class="item-emoji">🥤</span>
+        <div class="item-info">
+          <p class="item-nombre">Coca-Cola</p>
+          <p class="item-precio">$5.000</p>
+        </div>
+        <span class="item-cantidad">x2</span>
+      </div>
+      <div class="carrito-item">
+        <span class="item-emoji">🍕</span>
+        <div class="item-info">
+          <p class="item-nombre">Pizza Margarita</p>
+          <p class="item-precio">$24.000</p>
+        </div>
+        <span class="item-cantidad">x1</span>
+      </div>
+    </div>
+
+    <div class="drawer-pie">
+      <div class="pie-fila">
+        <span>Subtotal</span>
+        <strong>$52.000</strong>
+      </div>
+      <div class="pie-fila envio">
+        <span>Envío</span>
+        <span>$3.500</span>
+      </div>
+      <div class="pie-fila total">
+        <span>Total</span>
+        <strong>$55.500</strong>
+      </div>
+      <a href="#" class="btn-pedir">Ir a pagar →</a>
+      <a href="#" class="btn-vaciar">Vaciar carrito</a>
+    </div>
+  </div>
+
+
+  <nav>
+    <div class="logo">
+      <img src="img/Logo_Naranja-removebg-preview.webp
+      " alt="Logo SFJ">
+      <span>Speedy Fast Journey</span>
+    </div>
+    <ul class="menu">
+      <li><a href="home.html">Inicio</a></li>
+      <li><a href="restaurante.html">Restaurantes</a></li>
+      <li><a href="catalogo.html">Catálogo</a></li>
+      <li><a href="contacto.html" class="boton-contacto">Contáctanos</a></li>
+    </ul>
+
+    <label class="boton-carrito" for="toggle-carrito">🛒</label>
+  </nav>
+
+
+  <section class="rest-hero">
+    <img class="rest-hero-fondo" src="img/herorestaurantes.jpeg" alt="Restaurantes">
+    <div class="rest-hero-oscuro"></div>
+    <div class="rest-hero-texto">
+      <span class="etiqueta-amarilla">🍽️ Más de 500 opciones</span>
+      <h1>Todos tus restaurantes <span>favoritos</span></h1>
+      <p>Encuentra exactamente lo que se te antoja hoy y pídelo en minutos.</p>
+      <div class="hero-botones">
+        <a href="catalogo.html" class="boton-naranja">Ver catálogo →</a>
+        <a href="contacto.html" class="boton-transparente">Registrar negocio</a>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="rest-categorias">
+    <p class="subtitulo">Explorar por categoría</p>
+    <h2>¿Qué se te antoja?</h2>
+    <div class="cat-chips">
+      <a href="catalogo.html" class="cat-chip">🍔 Hamburguesas</a>
+      <a href="catalogo.html" class="cat-chip">🍕 Pizzas</a>
+      <a href="catalogo.html" class="cat-chip">🌮 Mexicana</a>
+      <a href="catalogo.html" class="cat-chip">🍣 Sushi</a>
+      <a href="catalogo.html" class="cat-chip">🥗 Ensaladas</a>
+      <a href="catalogo.html" class="cat-chip">🍗 Pollo</a>
+      <a href="catalogo.html" class="cat-chip">🍜 Asiática</a>
+      <a href="catalogo.html" class="cat-chip">🧁 Postres</a>
+    </div>
+  </section>
+
+
+  <section class="rest-seccion">
+    <p class="subtitulo">⭐ Mejor calificados</p>
+    <h2>Restaurantes destacados</h2>
+    <div class="rest-grilla">
+
+      <div class="rest-tarjeta">
+        <div class="rest-img-wrap">
+          <img src="img/hambuerguesa.jpeg" alt="Burger House">
+          <span class="badge naranja">⚡ 20 min</span>
+        </div>
+        <div class="rest-info">
+          <div class="rest-top">
+            <h3>Burger House</h3>
+            <span class="rating">⭐ 4.9</span>
+          </div>
+          <p class="rest-cat">🍔 Hamburguesas · Rápida</p>
+          <div class="rest-pie">
+            <span>Envío: $3.500</span>
+            <a href="catalogo.html" class="btn-mini">Ver menú →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="rest-tarjeta">
+        <div class="rest-img-wrap">
+          <img src="img/pizza.jpg" alt="La Piazza">
+          <span class="badge verde">🌿 Nuevo</span>
+        </div>
+        <div class="rest-info">
+          <div class="rest-top">
+            <h3>La Piazza</h3>
+            <span class="rating">⭐ 4.8</span>
+          </div>
+          <p class="rest-cat">🍕 Pizzas · Italiana</p>
+          <div class="rest-pie">
+            <span>Envío: $4.000</span>
+            <a href="catalogo.html" class="btn-mini">Ver menú →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="rest-tarjeta">
+        <div class="rest-img-wrap">
+          <img src="img/sushi.jpg" alt="Sakura Sushi">
+          <span class="badge amarillo">🔥 Popular</span>
+        </div>
+        <div class="rest-info">
+          <div class="rest-top">
+            <h3>Sakura Sushi</h3>
+            <span class="rating">⭐ 4.7</span>
+          </div>
+          <p class="rest-cat">🍣 Sushi · Japonesa</p>
+          <div class="rest-pie">
+            <span>Envío: $5.000</span>
+            <a href="catalogo.html" class="btn-mini">Ver menú →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="rest-tarjeta">
+        <div class="rest-img-wrap">
+          <img src="img/ensalada.jpeg" alt="Green Bowl">
+          <span class="badge verde">🥗 Saludable</span>
+        </div>
+        <div class="rest-info">
+          <div class="rest-top">
+            <h3>Green Bowl</h3>
+            <span class="rating">⭐ 4.6</span>
+          </div>
+          <p class="rest-cat">🥗 Ensaladas · Saludable</p>
+          <div class="rest-pie">
+            <span>Envío: $3.000</span>
+            <a href="catalogo.html" class="btn-mini">Ver menú →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="rest-tarjeta">
+        <div class="rest-img-wrap">
+          <img src="img/taquitos.jpg" alt="El Taquero">
+          <span class="badge rojo">🌶️ Picante</span>
+        </div>
+        <div class="rest-info">
+          <div class="rest-top">
+            <h3>El Taquero</h3>
+            <span class="rating">⭐ 4.8</span>
+          </div>
+          <p class="rest-cat">🌮 Mexicana · Tacos</p>
+          <div class="rest-pie">
+            <span>Envío: $3.500</span>
+            <a href="catalogo.html" class="btn-mini">Ver menú →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="rest-tarjeta">
+        <div class="rest-img-wrap">
+          <img src="img/cookies.png" alt="Sweet Cakes">
+          <span class="badge amarillo">🧁 Postres</span>
+        </div>
+        <div class="rest-info">
+          <div class="rest-top">
+            <h3>Sweet Cakes</h3>
+            <span class="rating">⭐ 4.9</span>
+          </div>
+          <p class="rest-cat">🧁 Postres · Repostería</p>
+          <div class="rest-pie">
+            <span>Envío: $2.000</span>
+            <a href="catalogo.html" class="btn-mini">Ver menú →</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <section class="seccion-mitad">
+    <div class="mitad-imagen">
+      <img src="img/addtiendahome.jpeg" alt="Restaurante">
+    </div>
+    <div class="mitad-texto fondo-naranja">
+      <span class="etiqueta-blanca">Para negocios</span>
+      <h2>¿Tu restaurante no está aquí?</h2>
+      <ul>
+        <li>Llega a miles de clientes nuevos cada día</li>
+        <li>Panel de control fácil de usar</li>
+        <li>Pagos rápidos y seguros</li>
+        <li>Soporte dedicado para tu negocio</li>
+      </ul>
+      <a href="contacto.html" class="boton-blanco">Registrar mi negocio →</a>
+    </div>
+  </section>
+
+
+  <footer>
+    <div class="footer-columnas">
+      <div>
+        <p class="footer-logo"><span>SFJ</span> Speedy Fast Journey</p>
+        <p>Conectamos los mejores sabores de la ciudad con las personas que los desean.</p>
+      </div>
+      <div>
+        <h4>Asóciate</h4>
+        <ul>
+          <li><a href="contacto.html">Cómo ser repartidor</a></li>
+          <li><a href="contacto.html">Haz tu tienda</a></li>
+          <li><a href="contacto.html">Programa de afiliados</a></li>
+          <li><a href="contacto.html">Tarifas y planes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Info SFJ</h4>
+        <ul>
+          <li><a href="contacto.html">Acerca de nosotros</a></li>
+          <li><a href="contacto.html">Contáctanos</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Prensa</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Términos de uso</a></li>
+          <li><a href="#">Política de privacidad</a></li>
+          <li><a href="#">Cookies</a></li>
+          <li><a href="#">Ayuda</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-inferior">
+      <p>© 2026 SFJ Speedy Fast Journey. Todos los derechos reservados.</p>
+      <div class="redes">
+        <a href="https://facebook.com" target="_blank">f</a>
+        <a href="https://linkedin.com" target="_blank">in</a>
+        <a href="https://twitter.com" target="_blank">tw</a>
+        <a href="https://instagram.com" target="_blank">ig</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

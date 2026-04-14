@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiénes Somos — SFJ Speedy Fast Journey</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style/globalstyless.css">
+  <link rel="stylesheet" href="style/quienes-somos.css">
+</head>
+<body>
+
+  <input type="checkbox" id="toggle-carrito">
+  <label class="carrito-overlay" for="toggle-carrito"></label>
+
+  <div id="sfj-drawer">
+    <div class="drawer-header">
+      <h3>Tu pedido 🛒</h3>
+      <label class="drawer-cerrar" for="toggle-carrito">✕</label>
+    </div>
+    <div class="drawer-lista">
+      <div class="carrito-item">
+        <span class="item-emoji">🍔</span>
+        <div class="item-info">
+          <p class="item-nombre">Hamburguesa Clásica</p>
+          <p class="item-precio">$18.000</p>
+        </div>
+        <span class="item-cantidad">x1</span>
+      </div>
+      <div class="carrito-item">
+        <span class="item-emoji">🥤</span>
+        <div class="item-info">
+          <p class="item-nombre">Coca-Cola</p>
+          <p class="item-precio">$5.000</p>
+        </div>
+        <span class="item-cantidad">x2</span>
+      </div>
+      <div class="carrito-item">
+        <span class="item-emoji">🍕</span>
+        <div class="item-info">
+          <p class="item-nombre">Pizza Margarita</p>
+          <p class="item-precio">$24.000</p>
+        </div>
+        <span class="item-cantidad">x1</span>
+      </div>
+    </div>
+    <div class="drawer-pie">
+      <div class="pie-fila"><span>Subtotal</span><strong>$52.000</strong></div>
+      <div class="pie-fila envio"><span>Envío</span><span>$3.500</span></div>
+      <div class="pie-fila total"><span>Total</span><strong>$55.500</strong></div>
+      <a href="#" class="btn-pedir">Ir a pagar →</a>
+      <a href="#" class="btn-vaciar">Vaciar carrito</a>
+    </div>
+  </div>
+
+  <nav>
+    <div class="logo">
+      <img src="img/Logo_Naranja-removebg-preview.webp" alt="Logo SFJ">
+      <span>Speedy Fast Journey</span>
+    </div>
+    <ul class="menu">
+      <li><a href="home.html">Inicio</a></li>
+      <li><a href="restaurante.html">Restaurantes</a></li>
+      <li><a href="catalogo.html">Catálogo</a></li>
+      <li><a href="quienes-somos.html">Quiénes Somos</a></li>
+      <li><a href="contacto.html" class="boton-contacto">Contáctanos</a></li>
+    </ul>
+    <label class="boton-carrito" for="toggle-carrito">🛒</label>
+  </nav>
+
+
+  <section class="qs-hero">
+    <img class="qs-hero-fondo" src="img/addtiendahome.jpeg" alt="Quiénes Somos">
+    <div class="qs-hero-oscuro"></div>
+    <div class="qs-hero-texto">
+      <span class="etiqueta-amarilla">🏍️ Nuestra historia</span>
+      <h1>Somos <span>SFJ</span></h1>
+      <p>Llevar la mejor comida de tu ciudad directamente a tu puerta, rápido, seguro y con sabor garantizado.</p>
+    </div>
+  </section>
+
+
+  <section class="qs-mv">
+    <div class="qs-mv-grid">
+      <div class="qs-mv-card mision">
+        <div class="mv-icono">🎯</div>
+        <h3>Misión</h3>
+        <p>Conectar a las personas con los mejores sabores de su ciudad de manera rápida, confiable y accesible, impulsando el crecimiento de restaurantes y repartidores aliados.</p>
+      </div>
+      <div class="qs-mv-card vision">
+        <div class="mv-icono">🔭</div>
+        <h3>Visión</h3>
+        <p>Ser la plataforma de delivery más confiada de Colombia para 2030, transformando la manera en que las personas disfrutan la comida en casa.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="qs-equipo">
+    <span class="subtitulo">Las personas detrás de SFJ</span>
+    <h2>Nuestros fundadores</h2>
+    <div class="qs-equipo-grid">
+      <div class="qs-miembro">
+        <div class="miembro-foto" style="background: linear-gradient(135deg, var(--naranja), #ffd600);">
+          <span>👨‍💼</span>
+        </div>
+        <h4>Jaime García</h4>
+        <p class="miembro-cargo">CEO & Co-fundador</p>
+        <p class="miembro-bio">Emprendedor con pasión por la logística y la tecnología.</p>
+      </div>
+      <div class="qs-miembro">
+        <div class="miembro-foto" style="background: linear-gradient(135deg, #D62B2B, var(--naranja));">
+          <span>👩‍💻</span>
+        </div>
+        <h4>Sharick Olmos</h4>
+        <p class="miembro-cargo">CTO & Co-fundadora</p>
+        <p class="miembro-bio">Ingeniera de sistemas creadora de productos que la gente ama usar.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="qs-cta">
+    <img class="qs-cta-fondo" src="img/trabajaconnostros.jpeg" alt="Únete">
+    <div class="qs-cta-oscuro"></div>
+    <div class="qs-cta-texto">
+      <span class="etiqueta-amarilla">🚀 Únete a nosotros</span>
+      <h2>¿Quieres ser parte de <span>SFJ</span>?</h2>
+      <div class="hero-botones">
+        <a href="contacto.html" class="boton-naranja">Contáctanos →</a>
+        <a href="catalogo.html" class="boton-transparente">Ver catálogo</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-columnas">
+      <div>
+        <p class="footer-logo"><span>SFJ</span> Speedy Fast Journey</p>
+        <p>Conectamos los mejores sabores de la ciudad con las personas que los desean.</p>
+      </div>
+      <div>
+        <h4>Asóciate</h4>
+        <ul>
+          <li><a href="contacto.html">Cómo ser repartidor</a></li>
+          <li><a href="contacto.html">Haz tu tienda</a></li>
+          <li><a href="contacto.html">Programa de afiliados</a></li>
+          <li><a href="contacto.html">Tarifas y planes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Info SFJ</h4>
+        <ul>
+          <li><a href="contacto.html">Acerca de nosotros</a></li>
+          <li><a href="contacto.html">Contáctanos</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Prensa</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Términos de uso</a></li>
+          <li><a href="#">Política de privacidad</a></li>
+          <li><a href="#">Cookies</a></li>
+          <li><a href="#">Ayuda</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-inferior">
+      <p>© 2026 SFJ Speedy Fast Journey. Todos los derechos reservados.</p>
+      <div class="redes">
+        <a href="https://facebook.com" target="_blank">f</a>
+        <a href="https://linkedin.com" target="_blank">in</a>
+        <a href="https://twitter.com" target="_blank">tw</a>
+        <a href="https://instagram.com" target="_blank">ig</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
